@@ -6,7 +6,7 @@ on:
     types: [published]
   push:
     branches:
-      - main
+      - drt/drwa/non-finalised-cli
   pull_request:
     branches:
       - main
