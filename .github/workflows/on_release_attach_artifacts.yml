@@ -18,14 +18,14 @@ jobs:
   build:
     strategy:
       matrix:
-        runs-on: [ubuntu-22.04, macos-13]
+        runs-on: [ubuntu-22.04, macos-14]
     runs-on: ${{ matrix.runs-on }}
     name: Build
     steps:
-      - name: Set up Go 1.23.6
+      - name: Set up Go 1.26.11
         uses: actions/setup-go@v3
         with:
-          go-version: 1.23.6
+          go-version: 1.26.11
         id: go
 
       - name: Check out code into the Go module directory
