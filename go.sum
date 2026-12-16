@@ -14,6 +14,8 @@ github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261211073054-25a02ad77738 h1:/S
 github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261211073054-25a02ad77738/go.mod h1:B2EY+F7Xald5JBO/gNuYeCyXJR4xBglWMAgAm7AS6VE=
 github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261216071950-ccd08a9972cc h1:OTHgWOMFKZQtgwHay3+quotT0dGl5kPJI5LBmZAztCo=
 github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261216071950-ccd08a9972cc/go.mod h1:B2EY+F7Xald5JBO/gNuYeCyXJR4xBglWMAgAm7AS6VE=
+github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261216114013-d0580f9c45cf h1:ZzJ1tv1mu6gNatVwxsluJ0He7k9vujSpOWRFxFopT08=
+github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261216114013-d0580f9c45cf/go.mod h1:B2EY+F7Xald5JBO/gNuYeCyXJR4xBglWMAgAm7AS6VE=
 github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261211065715-dec31290452c h1:P9I3z8SpFdWZQER8CzOouH26xNu/P/ddRsF9TX3aa/s=
 github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261211065715-dec31290452c/go.mod h1:sCUyEviWAxSLP53KsGiWH8dfzU2UggAkTCvTFOzP3aE=
 github.com/DharitriCore/drt-go-chain-vm-v1_4 v0.0.0-20261211095150-65ab804376ea h1:u8T2E7MWBtoJeyl1wnztxGhDmoFvb95OhI1w6XHf+wg=
