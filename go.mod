@@ -4,7 +4,7 @@ go 1.26
 
 require (
 	github.com/DharitriCore/drt-go-chain-scenario v0.0.0-20261211070829-5a9dfa37ac6a
-	github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261211073054-25a02ad77738
+	github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261216071950-ccd08a9972cc
 	github.com/DharitriCore/drt-go-chain-vm-v1_4 v0.0.0-20261211095150-65ab804376ea
 	github.com/urfave/cli/v2 v2.27.7
 )
