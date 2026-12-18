@@ -3,9 +3,9 @@ module github.com/DharitriCore/drt-go-chain-scenario-cli
 go 1.26
 
 require (
-	github.com/DharitriCore/drt-go-chain-scenario v0.0.0-20261211070829-5a9dfa37ac6a
-	github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261216114013-d0580f9c45cf
-	github.com/DharitriCore/drt-go-chain-vm-v1_4 v0.0.0-20261211095150-65ab804376ea
+	github.com/DharitriCore/drt-go-chain-scenario v0.0.0-20261218101333-7ef7f69f655a
+	github.com/DharitriCore/drt-go-chain-vm v0.0.0-20261218103632-32802c8e9e6f
+	github.com/DharitriCore/drt-go-chain-vm-v1_4 v0.0.0-20261218130620-69806646cd17
 	github.com/urfave/cli/v2 v2.27.7
 )
 
@@ -15,7 +15,7 @@ require (
 	github.com/DharitriCore/drt-go-chain-crypto v0.0.0-20261203103900-9819c31c9eb1 // indirect
 	github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b // indirect
 	github.com/DharitriCore/drt-go-chain-storage v0.0.0-20261203105600-ed8e024b6c84 // indirect
-	github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261211065715-dec31290452c // indirect
+	github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261218090913-e1180019e113 // indirect
 	github.com/TwiN/go-color v1.4.1 // indirect
 	github.com/btcsuite/btcd/btcec/v2 v2.5.0 // indirect
 	github.com/btcsuite/btcd/btcutil v1.2.0 // indirect
